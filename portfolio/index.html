@@ -26,8 +26,9 @@
 
   <main>
     <section id="hero">
-      <h1>안녕하세요, 박수경입니다.</h1>
+      <h1 id="typing" aria-label="안녕하세요, 박수경입니다.">안녕하세요, 박수경입니다.</h1>
       <a href="#projects">프로젝트 보기</a>
+      <a href="#contact">문의하기</a>
     </section>
 
     <section id="about" class="reveal">
@@ -42,11 +43,14 @@
         <li>HTML</li>
         <li>CSS</li>
         <li>JavaScript</li>
+        <li>GitHub</li>
       </ul>
     </section>
 
     <section id="projects" class="reveal">
       <h2>Projects</h2>
+      <div id="filters"></div>
+      <div id="spinner" class="hidden" aria-hidden="true"></div>
       <p id="status" aria-live="polite"></p>
       <button id="retry-btn" type="button" class="hidden">다시 시도</button>
       <div id="project-list"></div>
