@@ -8,3 +8,14 @@ button.addEventListener('click', () => {
   root.dataset.theme = next;
   localStorage.setItem('theme', next);
 });
+
+const menuButton = document.querySelector('#menu-btn');
+const menu = document.querySelector('#menu');
+
+menuButton.addEventListener('click', () => {
+  menu.classList.toggle('active');
+});
+
+menu.addEventListener('click', () => {
+  menu.classList.remove('active');
+});
