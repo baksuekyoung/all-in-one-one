@@ -3,49 +3,81 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>나의 포트폴리오</title>
+  <title>박수경 포트폴리오</title>
   <link rel="stylesheet" href="css/style.css">
   <script src="js/main.js" defer></script>
 </head>
 <body>
-  <header>
+  <header id="header">
     <nav>
-  <strong>My Portfolio</strong>
-  <ul id="menu">
-    <li><a href="#about">About</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#projects">Projects</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-  <div>
-    <button id="theme-btn" type="button">다크 모드</button>
-    <button id="menu-btn" type="button" aria-label="메뉴 열기">☰</button>
-  </div>
-</nav>
+      <strong>My Portfolio</strong>
+      <div class="buttons">
+        <button id="theme-btn" type="button">다크 모드</button>
+        <button id="menu-btn" type="button" aria-label="메뉴 열기">☰</button>
+      </div>
+      <ul id="menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
   </header>
+
   <main>
     <section id="hero">
       <h1>안녕하세요, 박수경입니다.</h1>
       <a href="#projects">프로젝트 보기</a>
     </section>
-    <section id="about">
+
+    <section id="about" class="reveal">
       <h2>About</h2>
-      <img src="images/profile.jpg" alt="박수경의 프로필 사진" width="200">
-      </p>사회복지학을 전공하고 직업훈련, 학교 행정, 작은도서관 커뮤니티 현장에서 일했습니다. 지금은 AI 활용을 배우며 교육에 도움이 되는 서비스를 만들고 싶습니다.</p>
+      <img src="images/profile.jpg" alt="박수경의 프로필 사진">
+      <p>사회복지학을 전공하고 직업훈련, 학교 행정, 작은도서관 커뮤니티 현장에서 일했습니다. 지금은 AI 활용을 배우며 교육에 도움이 되는 서비스를 만들고 싶습니다.</p>
     </section>
-    <section id="skills">
+
+    <section id="skills" class="reveal">
       <h2>Skills</h2>
-      <ul><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+      </ul>
     </section>
-    <section id="projects">
+
+    <section id="projects" class="reveal">
       <h2>Projects</h2>
+      <p id="status" aria-live="polite"></p>
+      <button id="retry-btn" type="button" class="hidden">다시 시도</button>
+      <div id="project-list"></div>
     </section>
-    <section id="contact">
+
+    <section id="contact" class="reveal">
       <h2>Contact</h2>
+      <form id="contact-form" novalidate>
+        <label for="name">이름</label>
+        <input id="name" name="name" type="text">
+        <small id="name-error"></small>
+
+        <label for="email">이메일</label>
+        <input id="email" name="email" type="email">
+        <small id="email-error"></small>
+
+        <label for="message">메시지</label>
+        <textarea id="message" name="message" rows="5"></textarea>
+        <small id="message-error"></small>
+
+        <button type="submit">보내기</button>
+        <p id="success" aria-live="polite"></p>
+      </form>
     </section>
   </main>
+
   <footer>
     <p>© 2026 박수경</p>
+    <a href="https://github.com/baksuekyoung" target="_blank" rel="noopener">GitHub</a>
   </footer>
+
+  <button id="top-btn" type="button" class="hidden" aria-label="맨 위로">↑</button>
 </body>
 </html>
