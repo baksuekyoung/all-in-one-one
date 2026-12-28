@@ -1,0 +1,9 @@
+:root { --bg: #ffffff; --text: #222222; }
+[data-theme="dark"] { --bg: #121212; --text: #eeeeee; }
+
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: sans-serif; }
+nav { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; padding: 16px; }
+nav ul { display: flex; gap: 16px; list-style: none; padding: 0; }
+a { color: var(--text); }
+section { padding: 60px 16px; }
