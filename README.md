@@ -3,7 +3,7 @@
 HTML, CSS, JavaScript만으로 만든 반응형 자기소개 웹페이지입니다.
 
 ## 배포 주소
-https://baksuekyoung.github.io/all-in-one/portfolio/
+https://baksuekyoung.github.io/all-in-one-one/portfolio/
 
 ## 사용 기술
 HTML5, CSS3 (Flexbox, Grid), JavaScript (ES6+), GitHub API, GitHub Pages
